@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:34:30.655Z",
+  "generatedAt": "2026-12-09T22:30:57.089Z",
   "productUrl": "https://www.ruehl24.de/de/protein/whey-protein-isolat/HyClear-Whey-Protein-Hydrolysat.html",
   "shouldNotify": false,
   "changes": [],
@@ -8,13 +8,13 @@
       "key": "bubblegum-control",
       "label": "Bubblegum",
       "status": "unverifiable",
-      "checkedAt": "2026-12-08T19:34:30.076Z",
+      "checkedAt": "2026-12-09T22:30:56.401Z",
       "excludedFromNotifications": true
     }
   ],
   "variants": [
     {
-      "checkedAt": "2026-12-08T19:33:43.012Z",
+      "checkedAt": "2026-12-09T22:30:08.848Z",
       "variant": {
         "key": "orange",
         "label": "Orangensaft",
@@ -29,7 +29,7 @@
       }
     },
     {
-      "checkedAt": "2026-12-08T19:33:57.350Z",
+      "checkedAt": "2026-12-09T22:30:23.270Z",
       "variant": {
         "key": "peach-passion-fruit",
         "label": "Pfirsich-Maracuja",
@@ -337,8 +337,8 @@
         "pageTitle": "Rühl24 - Rühls Bestes Nahrungsergänzungen für Fitness und Bodybuilding - HyClear® Whey Protein Hydrolysat",
         "waitDiagnostics": {
           "exitReason": "inactive-button-stable-after-banner-grace",
-          "elapsedMs": 8137,
-          "elapsedSinceTargetMs": 8131,
+          "elapsedMs": 8098,
+          "elapsedSinceTargetMs": 8092,
           "sampleCount": 17,
           "stableCount": 16,
           "minimumWaitMs": 4000,
@@ -376,18 +376,18 @@
         "valid": true
       },
       "processingEvidence": {
-        "networkRecordsAfterSelection": 3,
+        "networkRecordsAfterSelection": 5,
         "variantRequestObserved": false,
         "successfulVariantResponseObserved": false,
         "relevantDomMutationObserved": true,
-        "domMutationCount": 41713,
+        "domMutationCount": 42539,
         "networkWait": {
           "observedRequests": 1,
           "finishedRequests": 2,
           "failedRequests": 0,
           "inFlightRequests": 0,
-          "quietForMs": 1541,
-          "elapsedMs": 3165,
+          "quietForMs": 1571,
+          "elapsedMs": 3253,
           "timedOut": false
         },
         "matchedRequestUrls": [],
@@ -396,7 +396,7 @@
       "reason": "Der Warenkorb-Button ist deaktiviert oder inaktiv."
     },
     {
-      "checkedAt": "2026-12-08T19:34:30.076Z",
+      "checkedAt": "2026-12-09T22:30:56.401Z",
       "variant": {
         "key": "bubblegum-control",
         "label": "Bubblegum",
