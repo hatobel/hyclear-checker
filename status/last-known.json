@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T15:51:45.252Z",
+  "updatedAt": "2027-01-01T23:43:24.541Z",
   "variants": {
     "orange": {
       "status": "unavailable",
-      "checkedAt": "2027-01-01T15:51:18.030Z",
+      "checkedAt": "2027-01-01T23:42:55.571Z",
       "label": "Orangensaft",
       "articleNumber": "HyClear-Orange"
     },
     "peach-passion-fruit": {
       "status": "unavailable",
-      "checkedAt": "2027-01-01T15:51:31.762Z",
+      "checkedAt": "2027-01-01T23:43:10.052Z",
       "label": "Pfirsich-Maracuja",
       "articleNumber": "HyClear-Pfirsich-Maracuja"
     }
